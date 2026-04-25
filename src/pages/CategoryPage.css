@@ -1,0 +1,143 @@
+.cat-page { min-height: 100vh; }
+
+.cat-header {
+  padding: 32px 40px 20px;
+}
+
+.cat-heading {
+  font-family: 'Anton', sans-serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.cat-pre {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  color: #888;
+  margin-bottom: 4px;
+  font-weight: 400;
+}
+
+/* Filter tabs */
+.filter-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  border: 1.8px solid #ccc;
+  background: transparent;
+  padding: 7px 20px;
+  border-radius: 999px;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: all 0.18s;
+  color: #000;
+}
+
+.filter-tab:hover,
+.filter-tab.active {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* Products grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 28px 40px 60px;
+}
+
+.prod-card {
+  display: block;
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.2s;
+}
+
+.prod-card:hover { transform: translateY(-3px); }
+
+.prod-img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #f0f0f0;
+}
+
+.prod-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.3s;
+}
+
+.prod-card:hover .prod-img-wrap img { transform: scale(1.04); }
+
+.sold-out-tag {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Anton', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  color: #fff;
+}
+
+.prod-info {
+  margin-top: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.prod-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prod-new {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.62rem;
+  color: #888;
+}
+
+.prod-price {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.prod-title {
+  font-family: 'Anton', sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+@media (max-width: 900px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 520px) {
+  .products-grid { grid-template-columns: 1fr 1fr; padding: 16px 16px 40px; }
+  .cat-header { padding: 20px 16px 16px; }
+}

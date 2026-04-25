@@ -1,0 +1,227 @@
+/* .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.navbar-right {
+  justify-content: flex-end;
+}
+
+.navbar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-brand {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: #000;
+  font-weight: 400;
+}
+
+.nav-pill {
+  border: 1.8px solid #222;
+  background: transparent;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  color: #000;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.18s, color 0.18s;
+  white-space: nowrap;
+}
+
+.nav-pill:hover {
+  background: #000;
+  color: #fff;
+}
+
+.nav-icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  color: #000;
+}
+
+.nav-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-select {
+  border: 1.8px solid #222;
+  background: transparent;
+  padding: 5px 32px 5px 14px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  appearance: none;
+  -webkit-appearance: none;
+  color: #000;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 12px;
+  pointer-events: none;
+  font-size: 0.7rem;
+}
+
+.cart-pill {
+  min-width: 76px;
+} */
+
+
+
+/* ───────────────── NAVBAR ───────────────── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 14px 28px;
+
+  /* 🔥 KEY: Blend with hero */
+  background: transparent;
+  border-bottom: none;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  z-index: 100;
+
+  /* Optional premium effect */
+  backdrop-filter: blur(4px);
+}
+
+/* LEFT & RIGHT */
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.navbar-right {
+  justify-content: flex-end;
+}
+
+/* CENTER */
+.navbar-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* BRAND */
+.navbar-brand {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: #000;
+  text-decoration: none;
+}
+
+/* PILLS */
+.nav-pill {
+  border: 1.8px solid #000;
+  background: transparent;
+  padding: 6px 18px;
+  border-radius: 999px;
+
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  color: #000;
+
+  display: inline-flex;
+  align-items: center;
+
+  transition: all 0.2s ease;
+}
+
+.nav-pill:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* ICON */
+.nav-icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  color: #000;
+}
+
+/* SELECT */
+.nav-select-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-select {
+  border: 1.8px solid #000;
+  background: transparent;
+  padding: 6px 32px 6px 14px;
+  border-radius: 999px;
+
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+
+  font-family: 'Space Mono', monospace;
+  appearance: none;
+  cursor: pointer;
+}
+
+.select-arrow {
+  position: absolute;
+  right: 12px;
+  font-size: 0.7rem;
+  pointer-events: none;
+}
+
+/* CART */
+.cart-pill {
+  min-width: 80px;
+}
